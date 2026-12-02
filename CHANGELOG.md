@@ -2,7 +2,7 @@
 
 ## UNRELEASED
 
-### Added
+### 8.0.0
 
 - **Breaking**: reject `\` and `/*` in selectors, so escaped at-rules like `@\69 mport` are blocked
 - block every `@` rule except `@media`
